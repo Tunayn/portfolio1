@@ -1,0 +1,1 @@
+Open index.html in a browser. Replace preview_frame.png with any hero image.
